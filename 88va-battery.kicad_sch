@@ -1,0 +1,73 @@
+(kicad_sch (version 20230121) (generator eeschema)
+
+  (uuid 583775bc-a64b-442a-b58a-cb888d01c747)
+
+  (paper "A4")
+
+  (lib_symbols
+  )
+
+
+  (wire (pts (xy 137.16 100.33) (xy 149.86 100.33))
+    (stroke (width 0) (type default))
+    (uuid 0e647bd7-44da-4cfe-b420-91b677a56521)
+  )
+  (wire (pts (xy 137.16 92.71) (xy 149.86 92.71))
+    (stroke (width 0) (type default))
+    (uuid 3141731b-a928-4d15-abf8-dd4cfaaf37cb)
+  )
+
+  (sheet (at 95.25 80.01) (size 41.91 35.56) (fields_autoplaced)
+    (stroke (width 0.1524) (type solid))
+    (fill (color 0 0 0 0.0000))
+    (uuid b8022d0a-f6a7-4a4d-8ea3-564b6bf1bc5a)
+    (property "Sheetname" "coin_battery" (at 95.25 79.2984 0)
+      (effects (font (size 1.27 1.27)) (justify left bottom))
+    )
+    (property "Sheetfile" "coin_battery.kicad_sch" (at 95.25 116.1546 0)
+      (effects (font (size 1.27 1.27)) (justify left top))
+    )
+    (pin "BAT_3V" output (at 137.16 92.71 0)
+      (effects (font (size 1.27 1.27)) (justify right))
+      (uuid b1794405-5d1b-4034-b3db-8201ca34d46a)
+    )
+    (pin "BAT_GND" output (at 137.16 100.33 0)
+      (effects (font (size 1.27 1.27)) (justify right))
+      (uuid b8b8fdb7-9603-4ac1-aac4-3ef073da8aa9)
+    )
+    (instances
+      (project "vabat"
+        (path "/583775bc-a64b-442a-b58a-cb888d01c747" (page "2"))
+      )
+    )
+  )
+
+  (sheet (at 149.86 80.01) (size 43.18 35.56) (fields_autoplaced)
+    (stroke (width 0.1524) (type solid))
+    (fill (color 0 0 0 0.0000))
+    (uuid e7204326-c367-4342-90c3-707cfa4100ee)
+    (property "Sheetname" "VA Main Board" (at 149.86 79.2984 0)
+      (effects (font (size 1.27 1.27)) (justify left bottom))
+    )
+    (property "Sheetfile" "va_main_board.kicad_sch" (at 149.86 116.1546 0)
+      (effects (font (size 1.27 1.27)) (justify left top))
+    )
+    (pin "BAT_3V" input (at 149.86 92.71 180)
+      (effects (font (size 1.27 1.27)) (justify left))
+      (uuid 7d1d90d6-ffda-407e-ad41-22afb52b0d1a)
+    )
+    (pin "BAT_GND" input (at 149.86 100.33 180)
+      (effects (font (size 1.27 1.27)) (justify left))
+      (uuid 4e760df2-eb4d-4e76-a88d-cedfdbdde367)
+    )
+    (instances
+      (project "vabat"
+        (path "/583775bc-a64b-442a-b58a-cb888d01c747" (page "3"))
+      )
+    )
+  )
+
+  (sheet_instances
+    (path "/" (page "1"))
+  )
+)
