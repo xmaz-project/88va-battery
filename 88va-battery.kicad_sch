@@ -36,7 +36,7 @@
       (uuid b8b8fdb7-9603-4ac1-aac4-3ef073da8aa9)
     )
     (instances
-      (project "vabat"
+      (project "88va-battery"
         (path "/583775bc-a64b-442a-b58a-cb888d01c747" (page "2"))
       )
     )
@@ -61,7 +61,7 @@
       (uuid 4e760df2-eb4d-4e76-a88d-cedfdbdde367)
     )
     (instances
-      (project "vabat"
+      (project "88va-battery"
         (path "/583775bc-a64b-442a-b58a-cb888d01c747" (page "3"))
       )
     )

@@ -225,6 +225,17 @@
     (uuid fa1091d9-df95-4e58-9e6f-445bb15917da)
   )
 
+  (text "電池ホルダー\nCOMFORTABLE ELECTRONIC CO., LTD CH25-2032LF\nhttps://akizukidenshi.com/catalog/g/g100706/"
+    (at 107.95 118.11 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid 6a0ad042-31d3-44a0-8681-13e60f4b032d)
+  )
+  (text "スイッチングダイオード\n1N4148 100V200mA\nhttps://akizukidenshi.com/catalog/g/g100941/\n"
+    (at 107.95 82.55 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid 6e6daa10-af62-498d-81d7-fbb8ef75e001)
+  )
+
   (hierarchical_label "BAT_3V" (shape output) (at 171.45 95.25 0) (fields_autoplaced)
     (effects (font (size 1.27 1.27)) (justify left))
     (uuid cb542fbb-181b-4eb9-8b14-33c14bbfee01)
@@ -258,7 +269,7 @@
     (pin "1" (uuid fa78ca57-1294-4356-a810-08312d01e784))
     (pin "2" (uuid 3da2c8c4-f199-49c6-86b9-9489cfb4285e))
     (instances
-      (project "vabat"
+      (project "88va-battery"
         (path "/583775bc-a64b-442a-b58a-cb888d01c747/b8022d0a-f6a7-4a4d-8ea3-564b6bf1bc5a"
           (reference "D1") (unit 1)
         )
@@ -284,7 +295,7 @@
     (pin "1" (uuid c49142a8-056b-4a92-9567-5756a25248fe))
     (pin "2" (uuid 8c5749b9-0a04-4388-858c-a78b5bf21705))
     (instances
-      (project "vabat"
+      (project "88va-battery"
         (path "/583775bc-a64b-442a-b58a-cb888d01c747/b8022d0a-f6a7-4a4d-8ea3-564b6bf1bc5a"
           (reference "J1") (unit 1)
         )
@@ -310,7 +321,7 @@
     (pin "1" (uuid 20a0440f-26c3-4e14-951b-a0117ee25008))
     (pin "2" (uuid 632a2e7e-7457-4310-8d36-c868270a31b9))
     (instances
-      (project "vabat"
+      (project "88va-battery"
         (path "/583775bc-a64b-442a-b58a-cb888d01c747/b8022d0a-f6a7-4a4d-8ea3-564b6bf1bc5a"
           (reference "BT1") (unit 1)
         )
