@@ -317,7 +317,7 @@
     (property "Value" "CR2032" (at 128.27 103.5685 0)
       (effects (font (size 1.27 1.27)) (justify left))
     )
-    (property "Footprint" "Battery:BatteryHolder_Keystone_1057_1x2032" (at 124.46 102.616 90)
+    (property "Footprint" "MyLibrary:COMFORTABLE_CH25-2032LF" (at 124.46 102.616 90)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Datasheet" "~" (at 124.46 102.616 90)
